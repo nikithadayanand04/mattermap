@@ -1,0 +1,23 @@
+{
+  "name": "mattermap",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "cd backend && .venv/bin/uvicorn app.main:app --reload --port 8000",
+    "build": "vite build",
+    "build:core": "cd backend && .venv/bin/python setup.py -q build_ext --inplace",
+    "test": "cd backend && .venv/bin/python -m pytest -q",
+    "fixtures": "node backend/tests/make_parity_fixtures.mjs && node backend/tests/make_sample_inventory.mjs",
+    "start": "./run.sh"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

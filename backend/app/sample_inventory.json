@@ -1,0 +1,1562 @@
+{
+ "plants": [
+  {
+   "id": "ALP",
+   "name": "Alpha Refinery"
+  },
+  {
+   "id": "BET",
+   "name": "Beta Power Station"
+  },
+  {
+   "id": "GAM",
+   "name": "Gamma Steel Works"
+  }
+ ],
+ "items": [
+  {
+   "id": "ALP-10000",
+   "desc": "SS PIPE 304 2\" SCH 40",
+   "plant": "ALP",
+   "qty": 103,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "ALP-10008",
+   "desc": "SS PIPE 2 INCH",
+   "plant": "ALP",
+   "qty": 74,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "ALP-10016",
+   "desc": "CS PIPE A106 4\" SCH 80",
+   "plant": "ALP",
+   "qty": 31,
+   "unit": "M",
+   "price": 1400
+  },
+  {
+   "id": "ALP-10025",
+   "desc": "GATE VALVE CS 2 INCH 150#",
+   "plant": "ALP",
+   "qty": 14,
+   "unit": "EA",
+   "price": 9400
+  },
+  {
+   "id": "ALP-10031",
+   "desc": "FLANGE SS316 WN 3\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 9600
+  },
+  {
+   "id": "ALP-10037",
+   "desc": "BALL BRG 6205 2RS",
+   "plant": "ALP",
+   "qty": 30,
+   "unit": "EA",
+   "price": 850
+  },
+  {
+   "id": "ALP-10046",
+   "desc": "ELBOW 90 SS304 1 INCH",
+   "plant": "ALP",
+   "qty": 17,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "ALP-10054",
+   "desc": "GASKET SPIRAL WOUND 4 IN SS316",
+   "plant": "ALP",
+   "qty": 107,
+   "unit": "EA",
+   "price": 1570
+  },
+  {
+   "id": "ALP-10056",
+   "desc": "HEX BOLT M16X80 GR 8.8",
+   "plant": "ALP",
+   "qty": 224,
+   "unit": "EA",
+   "price": 70
+  },
+  {
+   "id": "ALP-10065",
+   "desc": "SS PIPE 316L 1-1/2\" SCH 10",
+   "plant": "ALP",
+   "qty": 98,
+   "unit": "M",
+   "price": 1790
+  },
+  {
+   "id": "ALP-10074",
+   "desc": "GI PIPE 1/2 INCH MEDIUM",
+   "plant": "ALP",
+   "qty": 26,
+   "unit": "M",
+   "price": 230
+  },
+  {
+   "id": "BET-10082",
+   "desc": "Stainless Pipe 304, 50mm",
+   "plant": "BET",
+   "qty": 37,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "BET-10084",
+   "desc": "Stainless Steel Pipe Grade 316 50mm Sch 40",
+   "plant": "BET",
+   "qty": 59,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "BET-10096",
+   "desc": "PIPE, CARBON STEEL, A106 GR B, DN 100, SCH 80",
+   "plant": "BET",
+   "qty": 61,
+   "unit": "M",
+   "price": 1400
+  },
+  {
+   "id": "BET-10102",
+   "desc": "VALVE GATE CARBON STEEL DN50 CLASS 300",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 9400
+  },
+  {
+   "id": "BET-10107",
+   "desc": "Weld Neck Flange Stainless 316 80 MM",
+   "plant": "BET",
+   "qty": 11,
+   "unit": "EA",
+   "price": 9600
+  },
+  {
+   "id": "BET-10116",
+   "desc": "BEARING BALL 6205-2RS",
+   "plant": "BET",
+   "qty": 21,
+   "unit": "EA",
+   "price": 850
+  },
+  {
+   "id": "BET-10120",
+   "desc": "ELBOW 90DEG STAINLESS 316 25MM",
+   "plant": "BET",
+   "qty": 36,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "BET-10131",
+   "desc": "Spiral Wound Gasket, SS316, 100mm",
+   "plant": "BET",
+   "qty": 349,
+   "unit": "EA",
+   "price": 1570
+  },
+  {
+   "id": "BET-10135",
+   "desc": "BOLT HEX M16 X 80 CLASS 8.8",
+   "plant": "BET",
+   "qty": 261,
+   "unit": "EA",
+   "price": 70
+  },
+  {
+   "id": "BET-10140",
+   "desc": "PIPE SS 304L DIA 40MM SCH10",
+   "plant": "BET",
+   "qty": 100,
+   "unit": "M",
+   "price": 1790
+  },
+  {
+   "id": "BET-10148",
+   "desc": "PIPE GALVANISED 15 MM",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "M",
+   "price": 230
+  },
+  {
+   "id": "GAM-10156",
+   "desc": "PIPE, SS304, DIA 50 MM",
+   "plant": "GAM",
+   "qty": 96,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "GAM-10162",
+   "desc": "STAINLES STEAL PIPE 316 2\"",
+   "plant": "GAM",
+   "qty": 21,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "GAM-10170",
+   "desc": "CS PIPE 4 INCH SCH 40 A106",
+   "plant": "GAM",
+   "qty": 33,
+   "unit": "M",
+   "price": 1400
+  },
+  {
+   "id": "GAM-10177",
+   "desc": "BALL VALVE CS DN50 CLASS 150",
+   "plant": "GAM",
+   "qty": 11,
+   "unit": "EA",
+   "price": 9400
+  },
+  {
+   "id": "GAM-10188",
+   "desc": "FLG WN SS 316 DN80",
+   "plant": "GAM",
+   "qty": 19,
+   "unit": "EA",
+   "price": 9600
+  },
+  {
+   "id": "GAM-10194",
+   "desc": "BRG BALL 6205 ZZ",
+   "plant": "GAM",
+   "qty": 7,
+   "unit": "EA",
+   "price": 850
+  },
+  {
+   "id": "GAM-10202",
+   "desc": "ELB SS304 90DEG DN25",
+   "plant": "GAM",
+   "qty": 33,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "GAM-10203",
+   "desc": "GSKT SPIRAL SS316 DN100",
+   "plant": "GAM",
+   "qty": 237,
+   "unit": "EA",
+   "price": 1570
+  },
+  {
+   "id": "GAM-10214",
+   "desc": "BOLT HEX M16X80 10.9",
+   "plant": "GAM",
+   "qty": 99,
+   "unit": "EA",
+   "price": 70
+  },
+  {
+   "id": "GAM-10220",
+   "desc": "MS PIPE 2 INCH SCH 40",
+   "plant": "GAM",
+   "qty": 19,
+   "unit": "M",
+   "price": 700
+  },
+  {
+   "id": "GAM-10230",
+   "desc": "GI PIPE 15 NB",
+   "plant": "GAM",
+   "qty": 116,
+   "unit": "M",
+   "price": 230
+  },
+  {
+   "id": "GAM-10237",
+   "desc": "PIP STAINLESS 316L DIA 50MM",
+   "plant": "GAM",
+   "qty": 71,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "BET-10238",
+   "desc": "VALVE, STAINLESS STEEL, GR 304L, 8\"",
+   "plant": "BET",
+   "qty": 12,
+   "unit": "EA",
+   "price": 97280
+  },
+  {
+   "id": "BET-10246",
+   "desc": "STAINLESS STEEL FLANGE 316 DN50",
+   "plant": "BET",
+   "qty": 39,
+   "unit": "EA",
+   "price": 6720
+  },
+  {
+   "id": "GAM-10258",
+   "desc": "SS ELBOW 316L 40MM",
+   "plant": "GAM",
+   "qty": 2,
+   "unit": "EA",
+   "price": 1540
+  },
+  {
+   "id": "BET-10263",
+   "desc": "GI PIP 2\"",
+   "plant": "BET",
+   "qty": 117,
+   "unit": "M",
+   "price": 770
+  },
+  {
+   "id": "GAM-10266",
+   "desc": "GALVANISED ELBOW 4\"",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "EA",
+   "price": 1120
+  },
+  {
+   "id": "ALP-10275",
+   "desc": "PIPE CARBON A106 DIA 80MM",
+   "plant": "ALP",
+   "qty": 10,
+   "unit": "M",
+   "price": 1120
+  },
+  {
+   "id": "BET-10283",
+   "desc": "CARBON STEEL FLANGE A53 1\"",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 1350
+  },
+  {
+   "id": "ALP-10287",
+   "desc": "SS FLANGE 304L 50MM",
+   "plant": "ALP",
+   "qty": 14,
+   "unit": "EA",
+   "price": 6720
+  },
+  {
+   "id": "ALP-10294",
+   "desc": "GSKT CARBON A53 DIA 15MM",
+   "plant": "ALP",
+   "qty": 163,
+   "unit": "EA",
+   "price": 150
+  },
+  {
+   "id": "BET-10304",
+   "desc": "VALVE GALVANIZED DIA 1.5\"",
+   "plant": "BET",
+   "qty": 37,
+   "unit": "EA",
+   "price": 8800
+  },
+  {
+   "id": "BET-10308",
+   "desc": "CARBON STEEL FLANGE A53 1\"",
+   "plant": "BET",
+   "qty": 27,
+   "unit": "EA",
+   "price": 1350
+  },
+  {
+   "id": "GAM-10316",
+   "desc": "GI VALVE 80MM",
+   "plant": "GAM",
+   "qty": 7,
+   "unit": "EA",
+   "price": 14960
+  },
+  {
+   "id": "ALP-10325",
+   "desc": "GI GSKT 8\"",
+   "plant": "ALP",
+   "qty": 293,
+   "unit": "EA",
+   "price": 980
+  },
+  {
+   "id": "ALP-10330",
+   "desc": "GASKET, CARBON STEEL, GR A53, DN150",
+   "plant": "ALP",
+   "qty": 284,
+   "unit": "EA",
+   "price": 690
+  },
+  {
+   "id": "GAM-10342",
+   "desc": "PIP STAINLESS 316 DIA 2\"",
+   "plant": "GAM",
+   "qty": 53,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "BET-10343",
+   "desc": "FLG STAINLESS 316L DIA 1.5\"",
+   "plant": "BET",
+   "qty": 11,
+   "unit": "EA",
+   "price": 5760
+  },
+  {
+   "id": "GAM-10355",
+   "desc": "GI PIP 150MM",
+   "plant": "GAM",
+   "qty": 95,
+   "unit": "M",
+   "price": 2310
+  },
+  {
+   "id": "ALP-10362",
+   "desc": "PIP STAINLESS 316 DIA 0.5\"",
+   "plant": "ALP",
+   "qty": 36,
+   "unit": "M",
+   "price": 670
+  },
+  {
+   "id": "GAM-10366",
+   "desc": "ELBOW GALVANIZED DIA 150MM",
+   "plant": "GAM",
+   "qty": 25,
+   "unit": "EA",
+   "price": 1620
+  },
+  {
+   "id": "GAM-10372",
+   "desc": "CS PIPE A105 80MM",
+   "plant": "GAM",
+   "qty": 88,
+   "unit": "M",
+   "price": 1120
+  },
+  {
+   "id": "GAM-10381",
+   "desc": "FLANGE, STAINLESS STEEL, GR 304L, 1.5\"",
+   "plant": "GAM",
+   "qty": 15,
+   "unit": "EA",
+   "price": 5760
+  },
+  {
+   "id": "GAM-10389",
+   "desc": "GI GSKT 8\"",
+   "plant": "GAM",
+   "qty": 38,
+   "unit": "EA",
+   "price": 980
+  },
+  {
+   "id": "GAM-10395",
+   "desc": "ELB STAINLESS 304L DIA 50MM",
+   "plant": "GAM",
+   "qty": 5,
+   "unit": "EA",
+   "price": 1820
+  },
+  {
+   "id": "GAM-10399",
+   "desc": "PIPE, CARBON STEEL, GR A106, 6\"",
+   "plant": "GAM",
+   "qty": 46,
+   "unit": "M",
+   "price": 2100
+  },
+  {
+   "id": "BET-10409",
+   "desc": "PIPE GALVANIZED DIA 8\"",
+   "plant": "BET",
+   "qty": 112,
+   "unit": "M",
+   "price": 3080
+  },
+  {
+   "id": "ALP-10418",
+   "desc": "PIP STAINLESS 304 DIA 2\"",
+   "plant": "ALP",
+   "qty": 81,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "GAM-10424",
+   "desc": "ELBOW, STAINLESS STEEL, GR 304, 3\"",
+   "plant": "GAM",
+   "qty": 7,
+   "unit": "EA",
+   "price": 2690
+  },
+  {
+   "id": "GAM-10428",
+   "desc": "GI GSKT 4\"",
+   "plant": "GAM",
+   "qty": 329,
+   "unit": "EA",
+   "price": 540
+  },
+  {
+   "id": "BET-10440",
+   "desc": "GASKET, GALVANISED, , DN100",
+   "plant": "BET",
+   "qty": 188,
+   "unit": "EA",
+   "price": 540
+  },
+  {
+   "id": "ALP-10447",
+   "desc": "VALVE, CARBON STEEL, GR A53, DN50",
+   "plant": "ALP",
+   "qty": 18,
+   "unit": "EA",
+   "price": 9400
+  },
+  {
+   "id": "GAM-10452",
+   "desc": "GI VLV 200MM",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "EA",
+   "price": 33440
+  },
+  {
+   "id": "BET-10459",
+   "desc": "STAINLESS STEEL VALVE 316L 1.5\"",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 25600
+  },
+  {
+   "id": "BET-10466",
+   "desc": "GASKET, GALVANISED, , DN150",
+   "plant": "BET",
+   "qty": 333,
+   "unit": "EA",
+   "price": 760
+  },
+  {
+   "id": "ALP-10469",
+   "desc": "FLANGE STAINLESS 304L DIA 150MM",
+   "plant": "ALP",
+   "qty": 8,
+   "unit": "EA",
+   "price": 16320
+  },
+  {
+   "id": "ALP-10476",
+   "desc": "GASKET, GALVANISED, , 8\"",
+   "plant": "ALP",
+   "qty": 180,
+   "unit": "EA",
+   "price": 980
+  },
+  {
+   "id": "GAM-10487",
+   "desc": "VALVE, GALVANISED, , DN80",
+   "plant": "GAM",
+   "qty": 29,
+   "unit": "EA",
+   "price": 14960
+  },
+  {
+   "id": "GAM-10496",
+   "desc": "PIPE, GALVANISED, , 1\"",
+   "plant": "GAM",
+   "qty": 33,
+   "unit": "M",
+   "price": 390
+  },
+  {
+   "id": "GAM-10500",
+   "desc": "PIP STAINLESS 304L DIA 0.5\"",
+   "plant": "GAM",
+   "qty": 25,
+   "unit": "M",
+   "price": 670
+  },
+  {
+   "id": "BET-10509",
+   "desc": "SS VALVE 316L 1\"",
+   "plant": "BET",
+   "qty": 32,
+   "unit": "EA",
+   "price": 18880
+  },
+  {
+   "id": "GAM-10515",
+   "desc": "SS ELBOW 304 1\"",
+   "plant": "GAM",
+   "qty": 13,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "GAM-10523",
+   "desc": "CS GSKT A105 80MM",
+   "plant": "GAM",
+   "qty": 235,
+   "unit": "EA",
+   "price": 410
+  },
+  {
+   "id": "ALP-10531",
+   "desc": "GALVANISED GASKET 0.5\"",
+   "plant": "ALP",
+   "qty": 241,
+   "unit": "EA",
+   "price": 170
+  },
+  {
+   "id": "GAM-10535",
+   "desc": "PIPE STAINLESS 304L DIA 50MM",
+   "plant": "GAM",
+   "qty": 78,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "ALP-10544",
+   "desc": "GI ELB 25MM",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 380
+  },
+  {
+   "id": "GAM-10551",
+   "desc": "GASKET, GALVANISED, , DN80",
+   "plant": "GAM",
+   "qty": 134,
+   "unit": "EA",
+   "price": 450
+  },
+  {
+   "id": "BET-10559",
+   "desc": "FLANGE, STAINLESS STEEL, GR 316, DN80",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 9600
+  },
+  {
+   "id": "GAM-10564",
+   "desc": "FLANGE STAINLESS 316L DIA 25MM",
+   "plant": "GAM",
+   "qty": 38,
+   "unit": "EA",
+   "price": 4320
+  },
+  {
+   "id": "BET-10567",
+   "desc": "SS PIPE 304 3\"",
+   "plant": "BET",
+   "qty": 92,
+   "unit": "M",
+   "price": 3580
+  },
+  {
+   "id": "BET-10578",
+   "desc": "VALVE, STAINLESS STEEL, GR 316L, DN25",
+   "plant": "BET",
+   "qty": 15,
+   "unit": "EA",
+   "price": 18880
+  },
+  {
+   "id": "ALP-10584",
+   "desc": "CS ELB A53 1\"",
+   "plant": "ALP",
+   "qty": 1,
+   "unit": "EA",
+   "price": 350
+  },
+  {
+   "id": "ALP-10594",
+   "desc": "CARBON STEEL ELBOW A106 DN80",
+   "plant": "ALP",
+   "qty": 38,
+   "unit": "EA",
+   "price": 840
+  },
+  {
+   "id": "ALP-10596",
+   "desc": "CS PIP A105 80MM",
+   "plant": "ALP",
+   "qty": 55,
+   "unit": "M",
+   "price": 1120
+  },
+  {
+   "id": "BET-10604",
+   "desc": "PIPE CARBON A53 DIA 200MM",
+   "plant": "BET",
+   "qty": 119,
+   "unit": "M",
+   "price": 2800
+  },
+  {
+   "id": "GAM-10614",
+   "desc": "PIPE, CARBON STEEL, GR A53, 0.5\"",
+   "plant": "GAM",
+   "qty": 112,
+   "unit": "M",
+   "price": 210
+  },
+  {
+   "id": "GAM-10622",
+   "desc": "SS ELB 316L 2\"",
+   "plant": "GAM",
+   "qty": 11,
+   "unit": "EA",
+   "price": 1820
+  },
+  {
+   "id": "GAM-10624",
+   "desc": "STAINLESS STEEL ELBOW 316L DN25",
+   "plant": "GAM",
+   "qty": 24,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "ALP-10635",
+   "desc": "SS PIP 304L 50MM",
+   "plant": "ALP",
+   "qty": 18,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "ALP-10638",
+   "desc": "GALVANISED ELBOW 0.5\"",
+   "plant": "ALP",
+   "qty": 34,
+   "unit": "EA",
+   "price": 280
+  },
+  {
+   "id": "BET-10647",
+   "desc": "FLANGE CARBON A53 DIA 25MM",
+   "plant": "BET",
+   "qty": 36,
+   "unit": "EA",
+   "price": 1350
+  },
+  {
+   "id": "BET-10651",
+   "desc": "GI ELBOW 1.5\"",
+   "plant": "BET",
+   "qty": 15,
+   "unit": "EA",
+   "price": 530
+  },
+  {
+   "id": "ALP-10663",
+   "desc": "STAINLESS STEEL VALVE 304L DN150",
+   "plant": "ALP",
+   "qty": 23,
+   "unit": "EA",
+   "price": 74880
+  },
+  {
+   "id": "ALP-10668",
+   "desc": "GALVANISED ELBOW DN80",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 920
+  },
+  {
+   "id": "ALP-10673",
+   "desc": "FLANGE, GALVANISED, , 4\"",
+   "plant": "ALP",
+   "qty": 12,
+   "unit": "EA",
+   "price": 3960
+  },
+  {
+   "id": "ALP-10681",
+   "desc": "STAINLESS STEEL VALVE 316 1\"",
+   "plant": "ALP",
+   "qty": 20,
+   "unit": "EA",
+   "price": 18880
+  },
+  {
+   "id": "GAM-10691",
+   "desc": "GALVANISED FLANGE DN50",
+   "plant": "GAM",
+   "qty": 5,
+   "unit": "EA",
+   "price": 2310
+  },
+  {
+   "id": "ALP-10697",
+   "desc": "GALVANISED ELBOW 6\"",
+   "plant": "ALP",
+   "qty": 25,
+   "unit": "EA",
+   "price": 1620
+  },
+  {
+   "id": "BET-10703",
+   "desc": "SS FLANGE 304 40MM",
+   "plant": "BET",
+   "qty": 2,
+   "unit": "EA",
+   "price": 5760
+  },
+  {
+   "id": "ALP-10710",
+   "desc": "CS VLV A53 6\"",
+   "plant": "ALP",
+   "qty": 19,
+   "unit": "EA",
+   "price": 23400
+  },
+  {
+   "id": "BET-10715",
+   "desc": "FLANGE CARBON A53 DIA 50MM",
+   "plant": "BET",
+   "qty": 36,
+   "unit": "EA",
+   "price": 2100
+  },
+  {
+   "id": "GAM-10721",
+   "desc": "GALVANISED FLANGE DN40",
+   "plant": "GAM",
+   "qty": 18,
+   "unit": "EA",
+   "price": 1980
+  },
+  {
+   "id": "GAM-10732",
+   "desc": "PIPE, GALVANISED, , 4\"",
+   "plant": "GAM",
+   "qty": 7,
+   "unit": "M",
+   "price": 1540
+  },
+  {
+   "id": "BET-10741",
+   "desc": "CS ELBOW A105 6\"",
+   "plant": "BET",
+   "qty": 34,
+   "unit": "EA",
+   "price": 1470
+  },
+  {
+   "id": "BET-10744",
+   "desc": "STAINLESS STEEL ELBOW 316 DN200",
+   "plant": "BET",
+   "qty": 33,
+   "unit": "EA",
+   "price": 6140
+  },
+  {
+   "id": "BET-10750",
+   "desc": "CS PIPE A53 3\"",
+   "plant": "BET",
+   "qty": 49,
+   "unit": "M",
+   "price": 1120
+  },
+  {
+   "id": "ALP-10758",
+   "desc": "CARBON STEEL FLANGE A53 DN80",
+   "plant": "ALP",
+   "qty": 8,
+   "unit": "EA",
+   "price": 3000
+  },
+  {
+   "id": "GAM-10768",
+   "desc": "ELBOW, CARBON STEEL, GR A106, 6\"",
+   "plant": "GAM",
+   "qty": 18,
+   "unit": "EA",
+   "price": 1470
+  },
+  {
+   "id": "ALP-10774",
+   "desc": "ELBOW CARBON A105 DIA 150MM",
+   "plant": "ALP",
+   "qty": 23,
+   "unit": "EA",
+   "price": 1470
+  },
+  {
+   "id": "ALP-10778",
+   "desc": "GALVANISED GASKET DN50",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 320
+  },
+  {
+   "id": "ALP-10790",
+   "desc": "FLANGE, STAINLESS STEEL, GR 316, 4\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 11520
+  },
+  {
+   "id": "BET-10791",
+   "desc": "FLG GALVANIZED DIA 1.5\"",
+   "plant": "BET",
+   "qty": 38,
+   "unit": "EA",
+   "price": 1980
+  },
+  {
+   "id": "ALP-10801",
+   "desc": "VLV GALVANIZED DIA 0.5\"",
+   "plant": "ALP",
+   "qty": 5,
+   "unit": "EA",
+   "price": 4950
+  },
+  {
+   "id": "GAM-10805",
+   "desc": "VALVE, STAINLESS STEEL, GR 316L, 1.5\"",
+   "plant": "GAM",
+   "qty": 14,
+   "unit": "EA",
+   "price": 25600
+  },
+  {
+   "id": "GAM-10815",
+   "desc": "GI FLANGE 4\"",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "EA",
+   "price": 3960
+  },
+  {
+   "id": "ALP-10822",
+   "desc": "STAINLESS STEEL GASKET 304L DN80",
+   "plant": "ALP",
+   "qty": 213,
+   "unit": "EA",
+   "price": 1310
+  },
+  {
+   "id": "ALP-10826",
+   "desc": "SS FLG 316L 150MM",
+   "plant": "ALP",
+   "qty": 23,
+   "unit": "EA",
+   "price": 16320
+  },
+  {
+   "id": "ALP-10839",
+   "desc": "CS ELB A105 2\"",
+   "plant": "ALP",
+   "qty": 17,
+   "unit": "EA",
+   "price": 570
+  },
+  {
+   "id": "GAM-10842",
+   "desc": "CS PIPE A106 200MM",
+   "plant": "GAM",
+   "qty": 57,
+   "unit": "M",
+   "price": 2800
+  },
+  {
+   "id": "GAM-10847",
+   "desc": "CARBON STEEL ELBOW A106 1.5\"",
+   "plant": "GAM",
+   "qty": 6,
+   "unit": "EA",
+   "price": 480
+  },
+  {
+   "id": "ALP-10857",
+   "desc": "FLG CARBON A106 DIA 150MM",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 5100
+  },
+  {
+   "id": "ALP-10861",
+   "desc": "CARBON STEEL VALVE A53 DN50",
+   "plant": "ALP",
+   "qty": 31,
+   "unit": "EA",
+   "price": 9400
+  },
+  {
+   "id": "ALP-10868",
+   "desc": "GASKET, CARBON STEEL, GR A105, 3\"",
+   "plant": "ALP",
+   "qty": 40,
+   "unit": "EA",
+   "price": 410
+  },
+  {
+   "id": "GAM-10875",
+   "desc": "GALVANISED PIPE DN50",
+   "plant": "GAM",
+   "qty": 101,
+   "unit": "M",
+   "price": 770
+  },
+  {
+   "id": "GAM-10886",
+   "desc": "GALVANISED VALVE DN200",
+   "plant": "GAM",
+   "qty": 10,
+   "unit": "EA",
+   "price": 33440
+  },
+  {
+   "id": "ALP-10892",
+   "desc": "CS FLANGE A53 0.5\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 1050
+  },
+  {
+   "id": "GAM-10899",
+   "desc": "SS ELB 316 150MM",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "EA",
+   "price": 4700
+  },
+  {
+   "id": "ALP-10904",
+   "desc": "FLG CARBON A53 DIA 15MM",
+   "plant": "ALP",
+   "qty": 13,
+   "unit": "EA",
+   "price": 1050
+  },
+  {
+   "id": "ALP-10912",
+   "desc": "ELBOW STAINLESS 316L DIA 150MM",
+   "plant": "ALP",
+   "qty": 13,
+   "unit": "EA",
+   "price": 4700
+  },
+  {
+   "id": "ALP-10918",
+   "desc": "VLV STAINLESS 316 DIA 100MM",
+   "plant": "ALP",
+   "qty": 16,
+   "unit": "EA",
+   "price": 52480
+  },
+  {
+   "id": "ALP-10927",
+   "desc": "SS FLG 316 15MM",
+   "plant": "ALP",
+   "qty": 2,
+   "unit": "EA",
+   "price": 3360
+  },
+  {
+   "id": "GAM-10933",
+   "desc": "SS VLV 304L 150MM",
+   "plant": "GAM",
+   "qty": 14,
+   "unit": "EA",
+   "price": 74880
+  },
+  {
+   "id": "GAM-10942",
+   "desc": "SS PIP 304 50MM",
+   "plant": "GAM",
+   "qty": 110,
+   "unit": "M",
+   "price": 2240
+  },
+  {
+   "id": "GAM-10946",
+   "desc": "PIPE GALVANIZED DIA 15MM",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "M",
+   "price": 230
+  },
+  {
+   "id": "ALP-10956",
+   "desc": "FLG CARBON A105 DIA 2\"",
+   "plant": "ALP",
+   "qty": 4,
+   "unit": "EA",
+   "price": 2100
+  },
+  {
+   "id": "GAM-10960",
+   "desc": "PIP STAINLESS 304 DIA 3\"",
+   "plant": "GAM",
+   "qty": 71,
+   "unit": "M",
+   "price": 3580
+  },
+  {
+   "id": "BET-10969",
+   "desc": "GASKET CARBON A53 DIA 0.5\"",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 150
+  },
+  {
+   "id": "ALP-10976",
+   "desc": "SS ELBOW 316 25MM",
+   "plant": "ALP",
+   "qty": 21,
+   "unit": "EA",
+   "price": 1100
+  },
+  {
+   "id": "ALP-10980",
+   "desc": "GI ELB 2\"",
+   "plant": "ALP",
+   "qty": 38,
+   "unit": "EA",
+   "price": 630
+  },
+  {
+   "id": "ALP-10992",
+   "desc": "CARBON STEEL ELBOW A106 DN80",
+   "plant": "ALP",
+   "qty": 21,
+   "unit": "EA",
+   "price": 840
+  },
+  {
+   "id": "BET-10994",
+   "desc": "CARBON STEEL PIPE A105 2\"",
+   "plant": "BET",
+   "qty": 90,
+   "unit": "M",
+   "price": 700
+  },
+  {
+   "id": "GAM-11007",
+   "desc": "VALVE, STAINLESS STEEL, GR 316, 1\"",
+   "plant": "GAM",
+   "qty": 4,
+   "unit": "EA",
+   "price": 18880
+  },
+  {
+   "id": "GAM-11012",
+   "desc": "GSKT CARBON A53 DIA 100MM",
+   "plant": "GAM",
+   "qty": 182,
+   "unit": "EA",
+   "price": 490
+  },
+  {
+   "id": "GAM-11015",
+   "desc": "GI VALVE 3\"",
+   "plant": "GAM",
+   "qty": 30,
+   "unit": "EA",
+   "price": 14960
+  },
+  {
+   "id": "GAM-11027",
+   "desc": "GALVANISED VALVE 0.5\"",
+   "plant": "GAM",
+   "qty": 20,
+   "unit": "EA",
+   "price": 4950
+  },
+  {
+   "id": "GAM-11031",
+   "desc": "FLANGE CARBON A106 DIA 0.5\"",
+   "plant": "GAM",
+   "qty": 35,
+   "unit": "EA",
+   "price": 1050
+  },
+  {
+   "id": "ALP-11036",
+   "desc": "PIP STAINLESS 304L DIA 25MM",
+   "plant": "ALP",
+   "qty": 97,
+   "unit": "M",
+   "price": 1120
+  },
+  {
+   "id": "GAM-11047",
+   "desc": "ELB STAINLESS 316 DIA 15MM",
+   "plant": "GAM",
+   "qty": 18,
+   "unit": "EA",
+   "price": 820
+  },
+  {
+   "id": "ALP-11056",
+   "desc": "ELBOW, STAINLESS STEEL, GR 304, DN40",
+   "plant": "ALP",
+   "qty": 10,
+   "unit": "EA",
+   "price": 1540
+  },
+  {
+   "id": "GAM-11063",
+   "desc": "CARBON STEEL ELBOW A53 DN15",
+   "plant": "GAM",
+   "qty": 2,
+   "unit": "EA",
+   "price": 260
+  },
+  {
+   "id": "GAM-11069",
+   "desc": "CARBON STEEL ELBOW A53 DN50",
+   "plant": "GAM",
+   "qty": 14,
+   "unit": "EA",
+   "price": 570
+  },
+  {
+   "id": "ALP-11071",
+   "desc": "CARBON STEEL FLANGE A53 4\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 3600
+  },
+  {
+   "id": "GAM-11080",
+   "desc": "SS VLV 316L 100MM",
+   "plant": "GAM",
+   "qty": 24,
+   "unit": "EA",
+   "price": 52480
+  },
+  {
+   "id": "ALP-11090",
+   "desc": "VALVE CARBON A106 DIA 0.5\"",
+   "plant": "ALP",
+   "qty": 26,
+   "unit": "EA",
+   "price": 4500
+  },
+  {
+   "id": "ALP-11096",
+   "desc": "CS PIP A105 1\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "M",
+   "price": 350
+  },
+  {
+   "id": "BET-11104",
+   "desc": "FLANGE, STAINLESS STEEL, GR 304, 1\"",
+   "plant": "BET",
+   "qty": 19,
+   "unit": "EA",
+   "price": 4320
+  },
+  {
+   "id": "BET-11107",
+   "desc": "FLG GALVANIZED DIA 40MM",
+   "plant": "BET",
+   "qty": 18,
+   "unit": "EA",
+   "price": 1980
+  },
+  {
+   "id": "BET-11113",
+   "desc": "GALVANISED FLANGE DN200",
+   "plant": "BET",
+   "qty": 17,
+   "unit": "EA",
+   "price": 7260
+  },
+  {
+   "id": "GAM-11125",
+   "desc": "SS PIP 316 8\"",
+   "plant": "GAM",
+   "qty": 32,
+   "unit": "M",
+   "price": 8960
+  },
+  {
+   "id": "ALP-11130",
+   "desc": "PIPE STAINLESS 304 DIA 80MM",
+   "plant": "ALP",
+   "qty": 18,
+   "unit": "M",
+   "price": 3580
+  },
+  {
+   "id": "BET-11139",
+   "desc": "FLANGE GALVANIZED DIA 0.5\"",
+   "plant": "BET",
+   "qty": 1,
+   "unit": "EA",
+   "price": 1160
+  },
+  {
+   "id": "GAM-11147",
+   "desc": "VALVE, GALVANISED, , 2\"",
+   "plant": "GAM",
+   "qty": 25,
+   "unit": "EA",
+   "price": 10340
+  },
+  {
+   "id": "ALP-11148",
+   "desc": "ELBOW, CARBON STEEL, GR A53, 8\"",
+   "plant": "ALP",
+   "qty": 0,
+   "unit": "EA",
+   "price": 1920
+  },
+  {
+   "id": "BET-11160",
+   "desc": "CARBON STEEL ELBOW A105 3\"",
+   "plant": "BET",
+   "qty": 12,
+   "unit": "EA",
+   "price": 840
+  },
+  {
+   "id": "BET-11164",
+   "desc": "GALVANISED FLANGE 8\"",
+   "plant": "BET",
+   "qty": 15,
+   "unit": "EA",
+   "price": 7260
+  },
+  {
+   "id": "BET-11172",
+   "desc": "GASKET, CARBON STEEL, GR A105, DN100",
+   "plant": "BET",
+   "qty": 106,
+   "unit": "EA",
+   "price": 490
+  },
+  {
+   "id": "BET-11177",
+   "desc": "PIP GALVANIZED DIA 1\"",
+   "plant": "BET",
+   "qty": 107,
+   "unit": "M",
+   "price": 390
+  },
+  {
+   "id": "BET-11185",
+   "desc": "SS FLANGE 304 6\"",
+   "plant": "BET",
+   "qty": 5,
+   "unit": "EA",
+   "price": 16320
+  },
+  {
+   "id": "GAM-11193",
+   "desc": "STAINLESS STEEL FLANGE 304L 1.5\"",
+   "plant": "GAM",
+   "qty": 30,
+   "unit": "EA",
+   "price": 5760
+  },
+  {
+   "id": "ALP-11197",
+   "desc": "FLG STAINLESS 316 DIA 3\"",
+   "plant": "ALP",
+   "qty": 27,
+   "unit": "EA",
+   "price": 9600
+  },
+  {
+   "id": "ALP-11210",
+   "desc": "PIP STAINLESS 304 DIA 6\"",
+   "plant": "ALP",
+   "qty": 71,
+   "unit": "M",
+   "price": 6720
+  },
+  {
+   "id": "ALP-11215",
+   "desc": "CARBON STEEL GASKET A106 DN50",
+   "plant": "ALP",
+   "qty": 270,
+   "unit": "EA",
+   "price": 290
+  },
+  {
+   "id": "ALP-11218",
+   "desc": "GI PIP 80MM",
+   "plant": "ALP",
+   "qty": 2,
+   "unit": "M",
+   "price": 1230
+  },
+  {
+   "id": "ALP-11228",
+   "desc": "CARBON STEEL PIPE A53 DN15",
+   "plant": "ALP",
+   "qty": 10,
+   "unit": "M",
+   "price": 210
+  },
+  {
+   "id": "ALP-11238",
+   "desc": "STAINLESS STEEL VALVE 304 1.5\"",
+   "plant": "ALP",
+   "qty": 7,
+   "unit": "EA",
+   "price": 25600
+  },
+  {
+   "id": "GAM-11243",
+   "desc": "PIPE, GALVANISED, , DN50",
+   "plant": "GAM",
+   "qty": 0,
+   "unit": "M",
+   "price": 770
+  },
+  {
+   "id": "BET-11249",
+   "desc": "STAINLESS STEEL GASKET 304L 1\"",
+   "plant": "BET",
+   "qty": 0,
+   "unit": "EA",
+   "price": 610
+  },
+  {
+   "id": "ALP-11257",
+   "desc": "GASKET, STAINLESS STEEL, GR 304L, DN200",
+   "plant": "ALP",
+   "qty": 33,
+   "unit": "EA",
+   "price": 2850
+  },
+  {
+   "id": "ALP-11266",
+   "desc": "CARBON STEEL FLANGE A106 1\"",
+   "plant": "ALP",
+   "qty": 30,
+   "unit": "EA",
+   "price": 1350
+  },
+  {
+   "id": "ALP-11267",
+   "desc": "VALVE, GALVANISED, , 3\"",
+   "plant": "ALP",
+   "qty": 4,
+   "unit": "EA",
+   "price": 14960
+  },
+  {
+   "id": "ALP-11275",
+   "desc": "GSKT CARBON A106 DIA 40MM",
+   "plant": "ALP",
+   "qty": 146,
+   "unit": "EA",
+   "price": 250
+  },
+  {
+   "id": "ALP-11284",
+   "desc": "STAINLESS STEEL ELBOW 304 6\"",
+   "plant": "ALP",
+   "qty": 27,
+   "unit": "EA",
+   "price": 4700
+  },
+  {
+   "id": "GAM-11288",
+   "desc": "VALVE, CARBON STEEL, GR A106, DN150",
+   "plant": "GAM",
+   "qty": 4,
+   "unit": "EA",
+   "price": 23400
+  },
+  {
+   "id": "ALP-11295",
+   "desc": "PIPE STAINLESS 316L DIA 0.5\"",
+   "plant": "ALP",
+   "qty": 111,
+   "unit": "M",
+   "price": 670
+  },
+  {
+   "id": "BET-11303",
+   "desc": "PIPE, CARBON STEEL, GR A105, 6\"",
+   "plant": "BET",
+   "qty": 5,
+   "unit": "M",
+   "price": 2100
+  },
+  {
+   "id": "BET-11313",
+   "desc": "ELBOW, CARBON STEEL, GR A53, DN15",
+   "plant": "BET",
+   "qty": 27,
+   "unit": "EA",
+   "price": 260
+  },
+  {
+   "id": "ALP-11319",
+   "desc": "STAINLESS STEEL VALVE 316 0.5\"",
+   "plant": "ALP",
+   "qty": 30,
+   "unit": "EA",
+   "price": 14400
+  },
+  {
+   "id": "BET-11325",
+   "desc": "PIPE GALVANIZED DIA 150MM",
+   "plant": "BET",
+   "qty": 4,
+   "unit": "M",
+   "price": 2310
+  },
+  {
+   "id": "ALP-11330",
+   "desc": "GALVANISED PIPE 4\"",
+   "plant": "ALP",
+   "qty": 74,
+   "unit": "M",
+   "price": 1540
+  },
+  {
+   "id": "GAM-11337",
+   "desc": "PIPE, GALVANISED, , 6\"",
+   "plant": "GAM",
+   "qty": 85,
+   "unit": "M",
+   "price": 2310
+  },
+  {
+   "id": "BET-11344",
+   "desc": "CS VLV A53 0.5\"",
+   "plant": "BET",
+   "qty": 6,
+   "unit": "EA",
+   "price": 4500
+  }
+ ]
+}
